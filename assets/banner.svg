@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="zerovexz, blockchain and DeFi security">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="400" rx="16" fill="#0b0e14"/>
+  <rect width="1280" height="400" rx="16" fill="url(#grid)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="70" y="128" font-size="76" font-weight="700" fill="#f2f4f8">zerovexz</text>
+    <text x="72" y="176" font-size="24" fill="#8b95a7">blockchain &amp; DeFi security</text>
+
+    <!-- A reentrancy bug, one block per step -->
+    <g stroke="#3a4356" stroke-width="2">
+      <path d="M262 288h45M499 288h45M736 288h45M973 288h45"/>
+    </g>
+
+    <g fill="#121722" stroke="#2c3446" stroke-width="1.5">
+      <rect x="70" y="244" width="192" height="88" rx="8"/>
+      <rect x="307" y="244" width="192" height="88" rx="8"/>
+      <rect x="544" y="244" width="192" height="88" rx="8"/>
+    </g>
+    <g fill="#1d1216" stroke="#ff5d6c" stroke-width="1.5">
+      <rect x="781" y="244" width="192" height="88" rx="8"/>
+      <rect x="1018" y="244" width="192" height="88" rx="8"/>
+    </g>
+
+    <g font-size="15" fill="#6b7589" text-anchor="middle">
+      <text x="166" y="273">01</text>
+      <text x="403" y="273">02</text>
+      <text x="640" y="273">03</text>
+      <text x="877" y="273" fill="#ff5d6c">04</text>
+      <text x="1114" y="273" fill="#ff5d6c">05</text>
+    </g>
+
+    <g font-size="20" fill="#d5dbe6" text-anchor="middle">
+      <text x="166" y="307">deposit()</text>
+      <text x="403" y="307">withdraw()</text>
+      <text x="640" y="307">receive()</text>
+      <text x="877" y="307" fill="#ff8a94">withdraw()</text>
+      <text x="1114" y="307" fill="#ff8a94">drained</text>
+    </g>
+  </g>
+</svg>

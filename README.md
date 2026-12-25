@@ -15,7 +15,7 @@ Some Minecraft stealers don't hardcode their server. They ask a contract where t
 
 ### DeFi hacks
 
-- [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): reentrancy, flash-loan oracle manipulation, and a front-runnable initializer, each as a broken contract, a fixed one, and a Foundry test that exploits the first and proves the second holds. 12/12 tests passing, CI green.
+- [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): reentrancy, flash-loan oracle manipulation, and a front-runnable initializer, each as a broken contract, a fixed one, and a Foundry test that exploits the first and proves the second holds. Built with Claude, which wrote the code and tests.
 - [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 incident reports, arranged so you can go from a short card to the transaction trail. The research is by kismp123 and s0sta, I reorganised it.
 
 ### Other things
@@ -25,7 +25,5 @@ Some Minecraft stealers don't hardcode their server. They ask a contract where t
 
 ### Next
 
-More bug classes in defi-defense-lab - signature replay on bridges is next -
-and reproducing real past incidents myself, using
-[DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) as the starting
-point.
+Learning every contract in defi-defense-lab well enough to explain and fix it
+myself, then studying real past incidents.

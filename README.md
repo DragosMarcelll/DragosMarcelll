@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zerovexz?tab=repositories"><img src="https://img.shields.io/badge/research%20repos-6-00d9ff?style=flat-square&logo=github&logoColor=white" alt="Research repos" /></a>
+  <a href="https://github.com/zerovexz?tab=repositories"><img src="https://img.shields.io/badge/public%20repos-10-00d9ff?style=flat-square&logo=github&logoColor=white" alt="Public repos" /></a>
   <img src="https://img.shields.io/badge/2026%20DeFi%20hacks-59%20folders-7c5cff?style=flat-square" alt="2026 DeFi hacks" />
   <img src="https://img.shields.io/badge/writeups-incremental%20%26%20reproducible-ff5ca8?style=flat-square" alt="Writeups" />
 </p>
@@ -46,7 +46,7 @@ I break down things that were built to be hidden: malware on Windows and inside 
 └── meta.json   # the same fields, machine-readable
 ```
 
-The full write-up for each hack lives in [`incident-database/2026/`](https://github.com/zerovexz/defi-security-incidents/tree/main/incident-database/2026), with quick-reference cards in [`hacks-reproduce/database/2026.md`](https://github.com/zerovexz/defi-security-incidents/blob/main/hacks-reproduce/database/2026.md).
+The full write-up for each hack lives in [`incident-database/2026/`](https://github.com/zerovexz/defi-security-incidents/tree/main/incident-database/2026), with quick-reference cards in [`hacks-reproduce/database/2026.md`](https://github.com/zerovexz/defi-security-incidents/blob/main/hacks-reproduce/database/2026.md). Credits to the original compilers are in the [archive README](https://github.com/zerovexz/defi-security-incidents#provenance--credit); the upstream projects and [DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) are also forked/starred here.
 
 ### How I write
 

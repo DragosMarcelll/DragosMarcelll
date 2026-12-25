@@ -4,6 +4,8 @@ I'm into DeFi security. What hooked me is that a protocol can hold millions, one
 
 The bugs I keep coming back to: reentrancy (the read-only kind too), price oracles with flash loans, access control, and replayed signatures on bridges.
 
+The write-ups below were put together with a lot of help from ChatGPT and other AI tools, on top of public sources. Read them as collected research, not solo findings.
+
 ### Malware that phones home through a smart contract
 
 Some Minecraft stealers don't hardcode their server. They ask a contract where to connect, so taking a domain down doesn't stop them.

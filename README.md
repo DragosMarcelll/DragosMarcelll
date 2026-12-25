@@ -1,28 +1,25 @@
-<img src="./assets/banner.svg" alt="zerovexz, DeFi security. Illustrative call trace of a reentrancy attack." width="100%">
+<img src="./assets/banner.svg" alt="zerovexz, DeFi and on-chain security. A Solidity withdraw function with a reentrancy bug: ETH is sent before the balance is set to zero." width="100%">
 
-### hey, I'm zerovexz
+I'm into DeFi security. What hooked me is that a protocol can hold millions, one line runs in the wrong order, and it's all gone in a single transaction that anyone can open and read afterwards. I'm learning to read those transactions and find the line.
 
-Student in Bucharest, learning DeFi security. What got me into it: a protocol can hold millions, one line runs in the wrong order, and the money leaves in a single transaction that anyone can read on-chain afterwards. I'm learning to read those transactions and find the line.
+The bugs I keep coming back to: reentrancy (the read-only kind too), price oracles with flash loans, access control, and replayed signatures on bridges.
 
-#### what I'm studying
+### Malware that phones home through a smart contract
 
-| bug class | the question I ask |
-| --- | --- |
-| reentrancy (read-only too) | what can run before state is updated? |
-| price oracles + flash loans | who can move this price inside one transaction? |
-| access control | who is actually allowed to call this? |
-| bridges + signatures | can this message be replayed or forged? |
+Some Minecraft stealers don't hardcode their server. They ask a contract where to connect, so taking a domain down doesn't stop them.
 
-#### what I built
+- [**silentnet-field-report**](https://github.com/zerovexz/silentnet-field-report): a stealer that looks up its server through a Polygon contract
+- [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): a two-stage loader doing the same thing on Ethereum
 
-[**pe-triage**](https://github.com/zerovexz/pe-triage): a small Python tool for a first look at a Windows executable without running it (sections, entropy, imports). Not DeFi, this is my reverse engineering side. Built with an AI coding assistant.
+### DeFi hacks
 
-#### where I learn from
+- [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 incident reports, arranged so you can go from a short card to the transaction trail. The research is by kismp123 and s0sta, I reorganised it.
 
-- [DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs): real hacks reproduced in Foundry
-- [s0sta/DeFi-Hacks-Reproduce](https://github.com/s0sta/DeFi-Hacks-Reproduce): root causes, one card per hack
-- [kismp123/DeFi-Security-Incident](https://github.com/kismp123/DeFi-Security-Incident): longer incident write-ups
+### Other things
 
-#### next
+- [**pe-triage**](https://github.com/zerovexz/pe-triage): a quick first look at a Windows executable without running it. Built with an AI coding assistant.
+- [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): taking a stealer apart in Ghidra
 
-Reproducing hacks in Foundry myself and writing up what I got wrong on the way.
+### Next
+
+Reproducing hacks in Foundry myself, using [DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) as the starting point, and writing down what I get wrong.

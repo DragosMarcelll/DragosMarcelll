@@ -1,31 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="zerovexz, DeFi security. An illustrative call trace of a reentrancy attack.">
-  <rect width="1280" height="360" rx="14" fill="#0d1117"/>
-  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="13.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
-    <text x="64" y="166" font-size="68" font-weight="700" fill="#f0f6fc">zerovexz</text>
-    <rect x="66" y="190" width="56" height="4" fill="#3fb950"/>
-    <text x="64" y="234" font-size="22" fill="#c9d1d9">defi security</text>
-    <text x="64" y="266" font-size="18" fill="#7d8590">reading how protocols get drained</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="zerovexz, DeFi and on-chain security">
+  <rect width="1200" height="340" rx="14" fill="#101214"/>
 
-    <line x1="500" y1="40" x2="500" y2="320" stroke="#21262d" stroke-width="1.5"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="160" font-size="68" font-weight="700" letter-spacing="-2" fill="#f2efe9">zerovexz</text>
+    <rect x="58" y="184" width="44" height="4" fill="#ff5d4d"/>
+    <text x="56" y="228" font-size="22" fill="#b9b4aa">DeFi and on-chain security</text>
+  </g>
 
-    <g stroke="#484f58" stroke-width="1.5" fill="none">
-      <path d="M548 76V286M548 112h22M548 148h22M548 286h22"/>
-      <path d="M592 162v22h22"/>
-      <path d="M636 198v22h22"/>
-      <path d="M680 234v16h22"/>
-    </g>
+  <rect x="462" y="24" width="714" height="292" rx="10" fill="#171a1d" stroke="#262a2f"/>
 
-    <g font-size="19" fill="#c9d1d9">
-      <text x="536" y="70"><tspan fill="#d2a8ff">Attacker</tspan>::attack()</text>
-      <text x="578" y="118"><tspan fill="#79c0ff">Vault</tspan>::deposit{value: 1 ether}()</text>
-      <text x="578" y="154"><tspan fill="#79c0ff">Vault</tspan>::withdraw()</text>
-      <text x="622" y="190"><tspan fill="#d2a8ff">Attacker</tspan>::receive{value: 1 ether}()</text>
-      <text x="666" y="226" fill="#ff7b72">Vault::withdraw()</text>
-      <text x="880" y="226" font-size="16" fill="#ff7b72">&lt;- re-entered</text>
-      <text x="710" y="256" fill="#ff7b72">Attacker::receive{value: 1 ether}()</text>
-      <text x="578" y="292">balances[msg.sender] = 0</text>
-      <text x="880" y="292" font-size="16" fill="#7d8590">// too late</text>
-    </g>
+  <rect x="463" y="142" width="712" height="28" fill="#ff5d4d" fill-opacity="0.16"/>
+  <rect x="463" y="142" width="4" height="28" fill="#ff5d4d"/>
+  <rect x="463" y="250" width="712" height="28" fill="#e8b04b" fill-opacity="0.13"/>
+  <rect x="463" y="250" width="4" height="28" fill="#e8b04b"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#d6d2ca" xml:space="preserve">
+    <text x="494" y="52"><tspan fill="#8fb4ff">function</tspan> withdraw() <tspan fill="#8fb4ff">external</tspan> {</text>
+    <text x="534" y="79"><tspan fill="#8fb4ff">uint256</tspan> amount = balances[msg.sender];</text>
+    <text x="534" y="131" fill="#ff8b7f">// ETH leaves here, and the caller gets to run code</text>
+    <text x="534" y="162">(<tspan fill="#8fb4ff">bool</tspan> ok, ) = msg.sender.call{value: amount}("");</text>
+    <text x="534" y="189">require(ok);</text>
+    <text x="534" y="239" fill="#e8b04b">// too late, the balance was still full during that call</text>
+    <text x="534" y="270">balances[msg.sender] = 0;</text>
+    <text x="494" y="294">}</text>
   </g>
 </svg>

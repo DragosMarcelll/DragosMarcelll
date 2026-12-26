@@ -17,6 +17,7 @@ Some Minecraft stealers don't hardcode their server. They ask a contract where t
 
 - [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): reentrancy, flash-loan oracle manipulation, and a front-runnable initializer, each as a broken contract, a fixed one, and a Foundry test that exploits the first and proves the second holds. Built with Claude, which wrote the code and tests.
 - [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 incident reports, arranged so you can go from a short card to the transaction trail. The research is by kismp123 and s0sta, I reorganised it.
+- [**defi-audit-framework**](https://github.com/zerovexz/defi-audit-framework): a toolkit for running security checks against DeFi code and exporting the evidence. Built with ChatGPT over many sessions; Claude screened it for secrets and verified its tests before it went up.
 
 ### Other things
 

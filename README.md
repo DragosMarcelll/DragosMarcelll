@@ -6,6 +6,10 @@ The bugs I keep coming back to: reentrancy (the read-only kind too), price oracl
 
 The write-ups below were put together with a lot of help from ChatGPT and other AI tools, on top of public sources. Read them as collected research, not solo findings.
 
+### Takedown reports
+
+- [**Takedown reports, January to March 2026**](takedowns.md): fake mods spreading stealers, what I reported and what came of it. Cloudflare restricted two Workers that were receiving stolen data.
+
 ### Malware that phones home through a smart contract
 
 Some Minecraft stealers don't hardcode their server. They ask a contract where to connect, so taking a domain down doesn't stop them.

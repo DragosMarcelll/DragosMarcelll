@@ -19,8 +19,9 @@ either.
 
 ## Cloudflare's replies
 
-Screenshots of the replies, cropped to the message. I can forward the original
-emails.
+Screenshots of the replies, cropped and enlarged. Two of them
+(`0083015d3f7f2870` and `f03e5e6b3b8ecf58`) stop before the last field, which
+names the mod. I can forward the original emails.
 
 ### `a24370eba22ed588` (26 January 2026)
 

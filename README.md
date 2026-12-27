@@ -1,34 +1,31 @@
-<img src="./assets/banner.svg" alt="zerovexz, DeFi and on-chain security. A Solidity withdraw function with a reentrancy bug: ETH is sent before the balance is set to zero." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="zerovexz" width="100%">
+</picture>
 
-I'm into DeFi security. What hooked me is that a protocol can hold millions, one line runs in the wrong order, and it's all gone in a single transaction that anyone can open and read afterwards. I'm learning to read those transactions and find the line.
+I report the servers that Minecraft stealers send stolen data to, and I'm learning how DeFi hacks work by rebuilding them.
 
-The bugs I keep coming back to: reentrancy (the read-only kind too), price oracles with flash loans, access control, and replayed signatures on bridges.
+I'm still early. AI does most of the technical work in these repos: I pick the problems, direct it and publish the result.
 
-The write-ups below were put together with a lot of help from ChatGPT and other AI tools, on top of public sources. Read them as collected research, not solo findings.
+## Takedowns
 
-### Takedown reports
+Fake copies of a Minecraft mod I had worked on were spreading stealers. In January 2026 I reported two Cloudflare Workers that were collecting the stolen data, and Cloudflare restricted both.
 
-- [**Takedown reports, January to March 2026**](takedowns.md): fake mods spreading stealers, what I reported and what came of it. Cloudflare restricted two Workers that were receiving stolen data.
+<a href="takedowns.md"><img src="assets/takedowns/a24370eba22ed588.png" alt="Cloudflare's reply to report a24370eba22ed588: We have restricted access to the reported URL(s)." width="620"></a>
 
-### Malware that phones home through a smart contract
+[All the reports and replies](takedowns.md), including the one that was rejected.
 
-Some Minecraft stealers don't hardcode their server. They ask a contract where to connect, so taking a domain down doesn't stop them.
+## Malware
 
-- [**silentnet-field-report**](https://github.com/zerovexz/silentnet-field-report): a stealer that looks up its server through a Polygon contract
-- [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): a two-stage loader doing the same thing on Ethereum
+Some Minecraft stealers ask a smart contract where their server is, so taking down one domain doesn't stop them.
 
-### DeFi hacks
+- [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): a two-stage loader that finds its server through Ethereum
+- [**silentnet-field-report**](https://github.com/zerovexz/silentnet-field-report): a stealer that does the same through Polygon
+- [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): a stealer taken apart in Ghidra
+- [**pe-triage**](https://github.com/zerovexz/pe-triage): a quick first look at a Windows program without running it
 
-- [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): reentrancy, flash-loan oracle manipulation, and a front-runnable initializer, each as a broken contract, a fixed one, and a Foundry test that exploits the first and proves the second holds. Built with Claude, which wrote the code and tests.
-- [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 incident reports, arranged so you can go from a short card to the transaction trail. The research is by kismp123 and s0sta, I reorganised it.
-- [**defi-audit-framework**](https://github.com/zerovexz/defi-audit-framework): a toolkit for running security checks against DeFi code and exporting the evidence. Built with ChatGPT over many sessions; Claude screened it for secrets and verified its tests before it went up.
+## DeFi
 
-### Other things
-
-- [**pe-triage**](https://github.com/zerovexz/pe-triage): a quick first look at a Windows executable without running it. Built with an AI coding assistant.
-- [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): taking a stealer apart in Ghidra
-
-### Next
-
-Learning every contract in defi-defense-lab well enough to explain and fix it
-myself, then studying real past incidents.
+- [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): broken contracts next to fixed ones, with tests that show the attack. It also has a price-move detector, which caught 3 of 6 past attacks it wasn't designed around. Built with Claude.
+- [**defi-audit-framework**](https://github.com/zerovexz/defi-audit-framework): runs security checks on DeFi code and saves the evidence. Built with ChatGPT.
+- [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 incident reports, reorganised so they're easier to search. The research is by kismp123 and s0sta.

@@ -1,8 +1,8 @@
 # Takedowns
 
-January to March 2026. Fake copies of Krypton were going around with stealers inside.
-Krypton is a Minecraft cheat client I used to work on as a Java developer. These are
-the reports I can still show from my emails. Claude helped me write this page.
+January to March 2026. Fake download sites for Krypton, a Minecraft cheat client, were
+handing out stealers. I reported the sites and the servers receiving the stolen data.
+These are the reports I can still show from my emails. Claude helped me write this page.
 
 The addresses are broken on purpose. Don't visit them.
 
@@ -12,11 +12,14 @@ The addresses are broken on purpose. Don't visit them.
 | 29 Jan | Cloudflare `b5a9f725f2001df0` | Worker receiving stolen data: `kxuqiwra[.]edinmclol[.]workers[.]dev` | Access restricted |
 | 29 Jan | Cloudflare `0083015d3f7f2870` | Second report on the same Worker | Access restricted |
 | by 30 Jan | Cloudflare `f03e5e6b3b8ecf58` | Third report on the same Worker, from my other email | Access restricted |
-| 26 Jan | Netcraft `NC-609751` | Fake download site serving malware | They could not confirm it. I sent screenshots of the code; on 1 Feb they replied the site was down |
+| 29 Jan | Lovable | Fake download site they were hosting: `krypton-client[.]com` | Accepted after I sent proof. The site went down on 30 Jan |
+| 30 Jan | Lovable | The same site, back up a few hours later | Accepted. On 2 Feb they offered to take it down immediately, no new proof needed |
+| 26 Jan | Netcraft `NC-609751` | The same site | They could not confirm it. I sent screenshots of the code; on 1 Feb they replied the site was down |
 | 20 Feb | Cloudflare `ac5addcccc244a86` | Another fake site | Content already gone when checked |
 | 1 Mar | Cloudflare `904c7e28d22d54af` | A third Worker | Rejected: not enough detail |
 
-I reported some to Lovable and GoDaddy too, but never got a confirmed result.
+I sent Lovable two more sites later, but they weren't hosting those. I also reported to
+GoDaddy, who confirmed they got it but never told me the result.
 
 ## What Cloudflare said
 
@@ -40,6 +43,6 @@ The full emails, zoomed in. I can forward the originals.
 
 ## What I learned
 
-- Send proof. Cloudflare rejected the report that had too little detail, and Netcraft
-  couldn't confirm mine until I sent screenshots of the code.
+- Send proof. Cloudflare rejected the report that had too little detail, and Lovable and
+  Netcraft both asked for evidence first.
 - They come back. One server goes down and the same thing shows up on a new address.

@@ -3,29 +3,29 @@
   <img src="assets/banner-light.svg" alt="zerovexz" width="100%">
 </picture>
 
-I report the servers that Minecraft stealers send stolen data to, and I'm learning how DeFi hacks work by rebuilding them.
+I take apart Minecraft malware and report the servers behind it. Also learning DeFi security.
 
-I'm still early. AI does most of the technical work in these repos: I pick the problems, direct it and publish the result.
+AI does most of the technical work in my repos. I pick what to work on, steer it and publish it.
 
-## Takedowns
+**Is that mod a rat?** → [rat-check](https://github.com/zerovexz/rat-check) looks at the .jar before you open the game, without running it.
 
-Fake copies of a Minecraft mod I had worked on were spreading stealers. In January 2026 I reported two Cloudflare Workers that were collecting the stolen data, and Cloudflare restricted both.
+### Takedowns
 
-<a href="takedowns.md"><img src="assets/takedowns/a24370eba22ed588.png" alt="Cloudflare's reply to report a24370eba22ed588: We have restricted access to the reported URL(s)." width="620"></a>
+Fake copies of Krypton, a Minecraft cheat client I used to work on, were going around with stealers inside. I reported the servers collecting the stolen data and Cloudflare restricted two of them. [My reports and their replies](takedowns.md)
 
-[All the reports and replies](takedowns.md), including the one that was rejected.
+### Malware I took apart
 
-## Malware
+| | |
+|---|---|
+| [weedhack](https://github.com/zerovexz/weedhack-breakdown) | fake "Hide Item Frame" mod, steals your Minecraft login |
+| [silentnet](https://github.com/zerovexz/silentnet-field-report) | hides its server address in a smart contract |
+| [bombay](https://github.com/zerovexz/bombay-stealer-casefile) | Windows stealer anyone could make from a website |
+| [jevil](https://github.com/zerovexz/jevil-research-card) | newer one, just notes so far |
 
-Some Minecraft stealers ask a smart contract where their server is, so taking down one domain doesn't stop them.
+### DeFi
 
-- [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): a two-stage loader that finds its server through Ethereum
-- [**silentnet-field-report**](https://github.com/zerovexz/silentnet-field-report): a stealer that does the same through Polygon
-- [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): a stealer taken apart in Ghidra
-- [**pe-triage**](https://github.com/zerovexz/pe-triage): a quick first look at a Windows program without running it
-
-## DeFi
-
-- [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): broken contracts next to fixed ones, with tests that show the attack. It also has a price-move detector, which caught 3 of 6 past attacks it wasn't designed around. Built with Claude.
-- [**defi-audit-framework**](https://github.com/zerovexz/defi-audit-framework): runs security checks on DeFi code and saves the evidence. Built with ChatGPT.
-- [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 incident reports, reorganised so they're easier to search. The research is by kismp123 and s0sta.
+| | |
+|---|---|
+| [defi-defense-lab](https://github.com/zerovexz/defi-defense-lab) | broken contracts, the attack, then the fix. Built with Claude |
+| [defi-audit-framework](https://github.com/zerovexz/defi-audit-framework) | runs security checks on DeFi code. Built with ChatGPT |
+| [defi-exploit-atlas](https://github.com/zerovexz/defi-exploit-atlas) | 821 hack reports, sorted. Research by kismp123 and s0sta |

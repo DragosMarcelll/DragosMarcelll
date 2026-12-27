@@ -1,27 +1,26 @@
-# Takedown reports, January to March 2026
+# Takedowns
 
-Fake copies of a Minecraft mod I had worked on were spreading stealers. These
-are the reports I can show from my email accounts. Written up with Claude from
-those emails. Addresses are defanged; do not visit them.
+January to March 2026. Fake copies of Krypton were going around with stealers inside.
+Krypton is a Minecraft cheat client I used to work on as a Java developer. These are
+the reports I can still show from my emails. Claude helped me write this page.
+
+The addresses are broken on purpose. Don't visit them.
 
 | Reported | To | What | Result |
 |---|---|---|---|
 | 26 Jan | Cloudflare `a24370eba22ed588` | Worker receiving stolen data: `4129806[.]synapsedin[.]workers[.]dev` | Access restricted |
 | 29 Jan | Cloudflare `b5a9f725f2001df0` | Worker receiving stolen data: `kxuqiwra[.]edinmclol[.]workers[.]dev` | Access restricted |
 | 29 Jan | Cloudflare `0083015d3f7f2870` | Second report on the same Worker | Access restricted |
-| by 30 Jan | Cloudflare `f03e5e6b3b8ecf58` | Third report on the same Worker, from my other address | Access restricted |
+| by 30 Jan | Cloudflare `f03e5e6b3b8ecf58` | Third report on the same Worker, from my other email | Access restricted |
 | 26 Jan | Netcraft `NC-609751` | Fake download site serving malware | They could not confirm it. I sent screenshots of the code; on 1 Feb they replied the site was down |
 | 20 Feb | Cloudflare `ac5addcccc244a86` | Another fake site | Content already gone when checked |
 | 1 Mar | Cloudflare `904c7e28d22d54af` | A third Worker | Rejected: not enough detail |
 
-I also sent reports to Lovable and GoDaddy. I have no confirmed result from
-either.
+I reported some to Lovable and GoDaddy too, but never got a confirmed result.
 
-## Cloudflare's replies
+## What Cloudflare said
 
-Screenshots of the replies, cropped and enlarged. Two of them
-(`0083015d3f7f2870` and `f03e5e6b3b8ecf58`) stop before the last field, which
-names the mod. I can forward the original emails.
+The full emails, zoomed in. I can forward the originals.
 
 ### `a24370eba22ed588` (26 January 2026)
 
@@ -41,7 +40,6 @@ names the mod. I can forward the original emails.
 
 ## What I learned
 
-- Evidence matters. Cloudflare rejected the report that lacked detail, and
-  Netcraft could not confirm my first one.
-- One takedown does not end it. The fake copies kept coming back on new
-  addresses.
+- Send proof. Cloudflare rejected the report that had too little detail, and Netcraft
+  couldn't confirm mine until I sent screenshots of the code.
+- They come back. One server goes down and the same thing shows up on a new address.

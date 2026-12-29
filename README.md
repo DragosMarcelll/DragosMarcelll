@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="zerovexz" width="100%">
+  <img src="assets/banner-light.svg" alt="Dragos" width="100%">
 </picture>
 
 I work on DeFi security and do some malware analysis. AI helps with the technical work in these projects.

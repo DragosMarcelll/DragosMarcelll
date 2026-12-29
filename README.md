@@ -21,6 +21,7 @@ I work on DeFi security and do some malware analysis. AI helps with the technica
 
 ### Security reports and fixes
 
-- 4 vulnerability reports sent privately on 28 December 2026: 1 accepted, 3 waiting for review. Details after they're fixed.
+- [QuantumLauncher advisory](https://github.com/Mrmayman/quantumlauncher/security/advisories/GHSA-pgw3-gw47-qq2r) (high): a malicious modpack could write files outside the game folder. Fixed in 0.6.0, credited to me. Found with AI help.
+- 3 more reports sent privately: 1 accepted, 2 waiting for review. Details after they're fixed.
 - [Slither pull request](https://github.com/crytic/slither/pull/3195): updates its list of known Solidity compiler bugs (waiting for review)
 - [Solhint pull request](https://github.com/protofire/solhint/pull/829): accepts Solidity 0.9.0 by default (waiting for review)

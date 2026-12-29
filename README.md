@@ -17,7 +17,6 @@ I work on DeFi security and do some malware analysis. AI helps with the technica
 - [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): stealer hidden in a fake game mod
 - [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): Windows stealer generated from a web panel
 - [**rat-check**](https://github.com/zerovexz/rat-check): checks Java mods for malware without running them
-- [**takedowns**](takedowns.md): abuse reports I sent against these malware campaigns and the replies
 
 ### Security reports and fixes
 
@@ -25,3 +24,4 @@ I work on DeFi security and do some malware analysis. AI helps with the technica
 - 3 more reports sent privately: 1 accepted, 2 waiting for review. Details after they're fixed.
 - [Slither pull request](https://github.com/crytic/slither/pull/3195): updates its list of known Solidity compiler bugs (waiting for review)
 - [Solhint pull request](https://github.com/protofire/solhint/pull/829): accepts Solidity 0.9.0 by default (waiting for review)
+- [Takedown reports](takedowns.md): abuse reports I sent against malware campaigns and the replies

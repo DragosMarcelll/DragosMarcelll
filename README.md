@@ -14,9 +14,9 @@ I work on DeFi security and do some malware analysis. AI helps with the technica
 ### Vulnerability reports
 
 **[QuantumLauncher: high severity, published](https://github.com/Mrmayman/quantumlauncher/security/advisories/GHSA-pgw3-gw47-qq2r)**
-A malicious modpack could write files outside the game folder. Fixed in 0.6.0, and I'm credited. Found with AI help.
+A malicious modpack could write files outside the game folder. Fixed in 0.6.0, and I'm credited.
 
-3 more reports sent privately: 1 accepted, 2 waiting for review. Details after they're fixed.
+3 more reports sent privately: 1 accepted, 2 waiting for review. Details will be posted after they're fixed.
 
 ### Fixes to security tools
 
@@ -26,12 +26,12 @@ A malicious modpack could write files outside the game folder. Fixed in 0.6.0, a
 ### DeFi security
 
 - [**defi-defense-lab**](https://github.com/zerovexz/defi-defense-lab): vulnerable contracts, tests that attack them, and fixed versions
-- [**defi-audit-framework**](https://github.com/zerovexz/defi-audit-framework): command-line tool that runs security checks on DeFi code
+- [**defi-audit-framework**](https://github.com/zerovexz/defi-audit-framework): command-line tool that runs multiple security checks on DeFi code
 - [**defi-exploit-atlas**](https://github.com/zerovexz/defi-exploit-atlas): 821 exploit reports, sorted.
 
 ### Malware analysis
 
-- [**silentnet-field-report**](https://github.com/zerovexz/silentnet-field-report): stealer that reads its server address from a smart contract
-- [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): stealer hidden in a fake game mod
-- [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): Windows stealer generated from a web panel
+- [**silentnet-field-report**](https://github.com/zerovexz/silentnet-field-report): NEW stealer that reads its server address from a smart contract (NEW)
+- [**weedhack-breakdown**](https://github.com/zerovexz/weedhack-breakdown): stealer hidden in a fake java game mods (OLD)
+- [**bombay-stealer-casefile**](https://github.com/zerovexz/bombay-stealer-casefile): Windows stealer generated from a web panel (NEW)
 - [**rat-check**](https://github.com/zerovexz/rat-check): checks Java mods for malware without running them
